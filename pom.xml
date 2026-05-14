@@ -9,7 +9,7 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.picpay-simplificado</groupId>
-	<artifactId>picpay-simplificado</artifactId>
+	<artifactId>payment-challenge</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name/>
 	<description/>
