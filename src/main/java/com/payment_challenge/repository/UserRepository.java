@@ -1,6 +1,6 @@
-package com.picpay_simplificado.repository;
+package com.payment_challenge.repository;
 
-import com.picpay_simplificado.domain.user.User;
+import com.payment_challenge.domain.user.User;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.Optional;

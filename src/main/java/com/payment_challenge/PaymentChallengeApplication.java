@@ -1,13 +1,13 @@
-package com.picpay_simplificado;
+package com.payment_challenge;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class PicpaySimplificadoApplication {
+public class PaymentChallengeApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(PicpaySimplificadoApplication.class, args);
+		SpringApplication.run(PaymentChallengeApplication.class, args);
 	}
 
 }

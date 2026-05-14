@@ -1,6 +1,6 @@
-package com.picpay_simplificado.domain.transaction;
+package com.payment_challenge.domain.transaction;
 
-import com.picpay_simplificado.domain.user.User;
+import com.payment_challenge.domain.user.User;
 import jakarta.persistence.*;
 import lombok.*;
 
@@ -9,6 +9,7 @@ import java.time.LocalDateTime;
 
 @Entity(name="transactions")
 @Table(name="transactions")
+@Builder
 @Getter
 @Setter
 @AllArgsConstructor

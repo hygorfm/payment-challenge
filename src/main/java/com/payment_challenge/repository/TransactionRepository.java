@@ -1,6 +1,6 @@
-package com.picpay_simplificado.repository;
+package com.payment_challenge.repository;
 
-import com.picpay_simplificado.domain.transaction.Transaction;
+import com.payment_challenge.domain.transaction.Transaction;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 public interface TransactionRepository extends JpaRepository<Transaction, Long> {

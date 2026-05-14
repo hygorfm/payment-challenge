@@ -1,4 +1,4 @@
-package com.picpay_simplificado.domain.user;
+package com.payment_challenge.domain.user;
 
 public enum UserType {
     COMMON,
